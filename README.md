@@ -21,7 +21,13 @@ Windows 11, Zotero 10.0.10에서 시험했습니다. macOS와 Linux에서는 돌
 
 ## 설치
 
-저장소를 내려받은 폴더에서 Claude Code를 열면 스킬을 바로 쓸 수 있습니다.
+저장소를 내려받습니다.
+
+```bash
+git clone https://github.com/esimkr/Research-skill.git
+```
+
+내려받은 `Research-skill` 폴더에서 Claude Code를 열면 스킬을 바로 쓸 수 있습니다.
 
 다른 프로젝트에서 쓰려면 `.claude/skills/evidence-pipeline` 폴더를 그 프로젝트의 `.claude/skills/` 아래로 복사합니다. 모든 프로젝트에서 쓰려면 홈 폴더의 `.claude/skills/` 아래에 둡니다.
 
