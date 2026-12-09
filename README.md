@@ -62,3 +62,7 @@ Windows 11, Zotero 10.0.10에서 시험했습니다. macOS와 Linux에서는 돌
 - 프리프린트의 저장소 칸에는 서버 이름(arXiv, bioRxiv, SSRN, ChemRxiv, Preprints.org 등)이 들어갑니다. 스킬이 모르는 서버는 운영 기관 이름이 들어갑니다. 예를 들어 PsyArXiv 논문은 "Center for Open Science"로 저장됩니다.
 - 영어 제목으로만 등록된 한글 논문은 영어 제목으로 저장됩니다.
 - DOI가 없는 논문은 Claude가 OpenAlex 정보로 서지를 직접 씁니다. 저장된 내용을 한 번 확인하세요.
+
+## 라이선스
+
+MIT. 전문은 [LICENSE](LICENSE)에 있습니다.
